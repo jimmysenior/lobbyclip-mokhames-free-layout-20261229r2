@@ -34,7 +34,7 @@ Most "free tools" lists are assembled from other lists. This one is not. A tool 
 - [Napkin AI](https://www.napkin.ai) - Paste text and get a finished infographic; we turned 7 lines of text into one. [Our test](https://mokhames.com/en/articles/napkin-ai/)
 - [Gamma](https://gamma.app) - Turns one line of text into a complete presentation; our prompt produced a finished 6-slide deck. [Our test](https://mokhames.com/en/articles/gamma/)
 - [BRIA RMBG 3.0](https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0) - Free background remover running on Bria's official Hugging Face Space — no account, no watermark; we ran it on 4 real images including curly hair and a glass vase (note: the model is licensed for non-commercial use). [Our test](https://mokhames.com/en/articles/remove-bg-alternatives/)
-- [MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/) - Removes photo backgrounds entirely inside your browser with the open-source ISNet model — your image is never uploaded to any server. (by MoKhames)
+- [MoKhames Background Remover](https://mokhames.com/en/tools/remove-background/) - Removes photo backgrounds on our own server with the open-source BiRefNet model (MIT): your photo is uploaded to us, processed in memory, and the processing copy is deleted at once; a copy may be kept for internal review for up to 7 days (newest 100 at most). (by MoKhames)
 - [Image Compressor](https://mokhames.com/en/tools/image-compressor/) - Compresses images locally in your browser; the file never leaves your device. (by MoKhames)
 - [Image Resizer](https://mokhames.com/en/tools/image-resizer/) - Resizes images locally in your browser to exact dimensions. (by MoKhames)
 
